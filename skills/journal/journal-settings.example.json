@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "setup_complete": false,
+  "publishing": {
+    "repository": null,
+    "local_root": null,
+    "posts_directory": "docs/blog",
+    "target_branch": "main",
+    "workflow_path": null,
+    "live_base_url": null
+  },
+  "preferences": {
+    "editing_recommendation": "full",
+    "featured_voices": [
+      "Uncle Ben",
+      "Lucifer",
+      "Alan Shore",
+      "God",
+      "Alan Watts",
+      "Bubbles",
+      "Ricky",
+      "Julian",
+      "Discount Store Marcus Aurelius",
+      "Discount Store Alan Shore",
+      "Discount Store Maximus",
+      "Discount Store Sherlock Holmes",
+      "Discount Store MacGyver",
+      "Discount Store House",
+      "Discount Store Hank Moody",
+      "Discount Store Howard Moon",
+      "Discount Store Ivan Danko"
+    ],
+    "voice_intensity": "balanced"
+  },
+  "installation": {
+    "source_directory": null,
+    "mirror_directories": []
+  }
+}

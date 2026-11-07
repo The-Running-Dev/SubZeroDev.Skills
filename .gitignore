@@ -1,0 +1,8 @@
+# Per-installation destinations, paths and preferences stay local.
+**/journal-settings.json
+
+# Local tooling and operating-system files.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
